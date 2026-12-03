@@ -1,0 +1,12 @@
+== before manual compaction (idle)
+pinned.queue=29.2MB pinned.hot=381.5MB control.queue=22.8MB control.hot=32.5MB 
+pinned scan ms: 214.194 140.176 142.018 137.756 139.891 
+control scan ms: 69.753 67.368 67.643 69.060 67.046 
+Compacted [pinned.hot [ysql_schema=public] [00004000000030008000000000004018]] tables.
+Compacted [pinned.queue [ysql_schema=public] [0000400000003000800000000000401e]] tables.
+Compacted [control.hot [ysql_schema=public] [00004001000030008000000000004101]] tables.
+Compacted [control.queue [ysql_schema=public] [00004001000030008000000000004107]] tables.
+== after manual compaction
+pinned.queue=27.9MB pinned.hot=25.0MB control.queue=22.5MB control.hot=24.6MB 
+pinned scan ms: 100.261 63.259 64.135 60.952 63.360 
+control scan ms: 126.790 61.816 59.230 61.040 60.174 

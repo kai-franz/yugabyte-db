@@ -1,0 +1,9 @@
+SET
+BEGIN
+ pg_backend_pid | inet_server_addr |              now              | pin_read 
+----------------+------------------+-------------------------------+----------
+          80256 | src-n1   | 2026-12-01 23:49:54.224708+00 |  1000000
+(1 row)
+
+ERROR:  Snapshot too old. Read point: { physical: 1796168994651342 }, earliest read time allowed: { physical: 1796172522024468 }, delta (usec): 3527.373s. Tablet: b4a8233c75c44f9d8f3c70739072bc34, Table: hot (00004000000030008000000000004101): kSnapshotTooOld
+ROLLBACK

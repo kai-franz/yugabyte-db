@@ -1,0 +1,3 @@
+--db_history_retention_pin_max_txn_age_sec=7200
+--enable_automatic_tablet_splitting=false
+--master_auto_run_initdb=true

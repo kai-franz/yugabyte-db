@@ -1,0 +1,13 @@
+SET
+BEGIN
+ pin_read 
+----------
+    20000
+(1 row)
+
+ pin_reread 
+------------
+      20000
+(1 row)
+
+COMMIT
