@@ -1,0 +1,24 @@
+== 05:06:27 before (idle, 0 bench left)
+pinned.queue=0.01GB control.hot=1.26GB control.queue=0.01GB pinned.hot=92.10GB 
+pinned [SELECT count(*), sum(v) FROM hot]: 3182.739 3177.482 3182.935 
+pinned [SELECT count(*), sum(v) FROM hot WHERE yb_hash_code(k) >= 30000 AND yb_hash_code(k) < 30655]: 111.996 103.682 105.097 
+pinned [SELECT id FROM queue ORDER BY id LIMIT 10]: 48.131 48.254 47.113 
+control [SELECT count(*), sum(v) FROM hot]: 797.756 777.740 777.828 
+control [SELECT count(*), sum(v) FROM hot WHERE yb_hash_code(k) >= 30000 AND yb_hash_code(k) < 30655]: 43.524 43.309 41.738 
+control [SELECT id FROM queue ORDER BY id LIMIT 10]: 47.443 46.295 46.603 
+Compacted [pinned.hot [ysql_schema=public] [00004000000030008000000000004101]] tables.
+  took 79s
+Compacted [pinned.queue [ysql_schema=public] [00004000000030008000000000004107]] tables.
+  took 0s
+Compacted [control.hot [ysql_schema=public] [00004001000030008000000000004101]] tables.
+  took 1s
+Compacted [control.queue [ysql_schema=public] [00004001000030008000000000004107]] tables.
+  took 0s
+== 05:08:30 after
+pinned.queue=0.00GB control.hot=0.18GB control.queue=0.00GB pinned.hot=0.18GB 
+pinned [SELECT count(*), sum(v) FROM hot]: 162.289 137.430 140.377 
+pinned [SELECT count(*), sum(v) FROM hot WHERE yb_hash_code(k) >= 30000 AND yb_hash_code(k) < 30655]: 19.554 19.638 18.744 
+pinned [SELECT id FROM queue ORDER BY id LIMIT 10]: 13.946 14.122 13.935 
+control [SELECT count(*), sum(v) FROM hot]: 158.876 136.414 136.588 
+control [SELECT count(*), sum(v) FROM hot WHERE yb_hash_code(k) >= 30000 AND yb_hash_code(k) < 30655]: 20.987 20.420 20.540 
+control [SELECT id FROM queue ORDER BY id LIMIT 10]: 13.760 13.687 14.511 

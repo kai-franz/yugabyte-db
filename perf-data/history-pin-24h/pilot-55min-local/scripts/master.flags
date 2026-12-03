@@ -1,0 +1,4 @@
+--timestamp_history_retention_interval_sec=60
+--db_history_retention_pin_min_txn_age_sec=10
+--enable_automatic_tablet_splitting=false
+--master_auto_run_initdb=true

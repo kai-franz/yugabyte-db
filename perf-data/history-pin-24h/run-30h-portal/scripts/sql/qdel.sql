@@ -1,0 +1,1 @@
+DELETE FROM queue WHERE id IN (SELECT id FROM queue ORDER BY id LIMIT 100);

@@ -1,0 +1,5 @@
+--db_history_retention_pin_max_txn_age_sec=7200
+--db_history_retention_pin_log_interval_sec=30
+--memstore_size_mb=8
+--enable_automatic_tablet_splitting=false
+--ysql_num_shards_per_tserver=1

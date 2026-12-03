@@ -1,0 +1,3 @@
+CREATE TABLE hot (k int PRIMARY KEY, v bigint NOT NULL, pad text NOT NULL) SPLIT INTO 12 TABLETS;
+CREATE SEQUENCE qs CACHE 100;
+CREATE TABLE queue (id bigint, payload text, PRIMARY KEY (id ASC));

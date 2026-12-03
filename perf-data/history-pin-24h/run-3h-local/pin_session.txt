@@ -1,0 +1,10 @@
+SET
+BEGIN
+ pg_backend_pid |              now              | pin_read 
+----------------+-------------------------------+----------
+          79587 | 2026-12-01 01:13:36.444585+00 |    20000
+(1 row)
+
+ERROR:  Snapshot too old. Read point: { physical: 1796087616470445 }, earliest read time allowed: { physical: 1796089416128554 }, delta (usec): 1799.658s. Tablet: e786f4926ff7412fbfb2afd6a1ea099d, Table: hot (00004000000030008000000000004018): kSnapshotTooOld
+ERROR:  current transaction is aborted, commands ignored until end of transaction block
+ROLLBACK
